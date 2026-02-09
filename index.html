@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alapan Banerjee - Fitness & Wellness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>ALAPAN BANERJEE</h2>
+                <p class="tagline">Fitness & Wellness</p>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="slideshow-container">
+            <!-- Add your images here -->
+            <div class="slide fade">
+                <div class="hero-overlay"></div>
+                <img src="images/hero1.jpg" alt="Fitness 1">
+                <div class="hero-content">
+                    <h1 class="hero-title">Transform Your Life</h1>
+                    <p class="hero-subtitle">Through Fitness, Diet & Discipline</p>
+                    <a href="#contact" class="cta-button">Get Started</a>
+                </div>
+            </div>
+            <div class="slide fade">
+                <div class="hero-overlay"></div>
+                <img src="images/hero2.jpg" alt="Fitness 2">
+                <div class="hero-content">
+                    <h1 class="hero-title">Strength Beyond Limits</h1>
+                    <p class="hero-subtitle">Dedicated to Your Wellness Journey</p>
+                    <a href="#about" class="cta-button">Learn More</a>
+                </div>
+            </div>
+            <div class="slide fade">
+                <div class="hero-overlay"></div>
+                <img src="images/hero3.jpg" alt="Fitness 3">
+                <div class="hero-content">
+                    <h1 class="hero-title">Discipline Creates Success</h1>
+                    <p class="hero-subtitle">Your Path to Peak Performance</p>
+                    <a href="#gallery" class="cta-button">View Gallery</a>
+                </div>
+            </div>
+            
+            <!-- Navigation arrows -->
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+        </div>
+        
+        <!-- Dots -->
+        <div class="dots-container">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+
+    <!-- Inspirational Quote -->
+    <section class="quote-section">
+        <div class="container">
+            <blockquote class="quote">
+                <i class="fas fa-quote-left"></i>
+                <p>"The body achieves what the mind believes. Success is what comes after you stop making excuses."</p>
+                <i class="fas fa-quote-right"></i>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/about.jpg" alt="Alapan Banerjee">
+                </div>
+                <div class="about-text">
+                    <h3>Alapan Banerjee</h3>
+                    <h4>Fitness Enthusiast | Nutrition Expert | Lifestyle Coach</h4>
+                    <p>
+                        Welcome to my fitness journey! I'm Alapan Banerjee, a dedicated fitness and wellness enthusiast 
+                        committed to helping others achieve their health goals through proper training, strict dietary 
+                        discipline, and a holistic approach to wellness.
+                    </p>
+                    <p>
+                        With years of experience in gym training and nutrition, I believe that true fitness comes from 
+                        the perfect balance of consistent exercise, mindful eating, and mental strength. My mission is 
+                        to inspire and guide individuals on their path to becoming the best version of themselves.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>5+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100+</h3>
+                            <p>Lives Transformed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Dedication</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section 2 -->
+    <section class="quote-section quote-dark">
+        <div class="container">
+            <blockquote class="quote">
+                <i class="fas fa-quote-left"></i>
+                <p>"Discipline is doing what needs to be done, even when you don't want to do it."</p>
+                <i class="fas fa-quote-right"></i>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">My Fitness Journey in Pictures</p>
+            
+            <div class="gallery-grid">
+                <!-- Add your gallery images here -->
+                <div class="gallery-item">
+                    <img src="images/gallery1.jpg" alt="Training 1">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery2.jpg" alt="Training 2">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery3.jpg" alt="Training 3">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery4.jpg" alt="Training 4">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery5.jpg" alt="Training 5">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery6.jpg" alt="Training 6">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="publications-section">
+        <div class="container">
+            <h2 class="section-title">Publications & Articles</h2>
+            <p class="section-subtitle">Sharing Knowledge & Insights</p>
+            
+            <div class="publications-grid">
+                <!-- Publication 1 -->
+                <div class="publication-card">
+                    <div class="publication-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>The Science of Muscle Building</h3>
+                    <p class="publication-date">January 2026</p>
+                    <p>An in-depth guide on effective muscle building techniques, proper form, and progressive overload principles for optimal gains.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Publication 2 -->
+                <div class="publication-card">
+                    <div class="publication-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Nutrition for Peak Performance</h3>
+                    <p class="publication-date">December 2024</p>
+                    <p>Understanding macronutrients, meal timing, and dietary strategies to fuel your workouts and optimize recovery.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Publication 3 -->
+                <div class="publication-card">
+                    <div class="publication-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Mental Strength & Discipline</h3>
+                    <p class="publication-date">November 2023</p>
+                    <p>Building mental resilience, developing consistency, and cultivating the discipline needed for long-term fitness success.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to start your fitness journey?</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>alapanbanerjee.2020@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 8116476584</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Asansol, West Bengal, India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/alapan.banerjee.984" target="_blank" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/banerjee_05_/" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://x.com/I_AM_ALAPAN" target="_blank" title="X (Twitter)">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="from_name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="from_email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Alapan Banerjee</h3>
+                    <p>Transforming lives through fitness, nutrition, and discipline.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#publications">Publications</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/alapan.banerjee.984" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/banerjee_05_/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/I_AM_ALAPAN" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Alapan Banerjee. All Rights Reserved.</p>
+                <p class="designer-credit">Designed & Developed by <strong>Sandipan Banerjee</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
